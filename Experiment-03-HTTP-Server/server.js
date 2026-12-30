@@ -6,6 +6,7 @@ const server = http.createServer((req, res) => {
   res.setHeader("X-Workshop", "FSD-Workshop-I");
   res.end("Hello World");
 });
+// Demonstrates a simple HTTP server using Node.js http module
 
 const PORT = 3000;
 server.listen(PORT, () => console.log(`Server running at http://localhost:${PORT}`));
