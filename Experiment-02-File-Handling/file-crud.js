@@ -2,6 +2,7 @@ import { writeFile, readFile, appendFile, unlink, mkdir, readdir, rm } from "nod
 
 const fileName = "notes.txt";
 const folderName = "demo-folder";
+// Demonstrates file and directory CRUD operations using Node.js fs/promises module
 
 try {
   await mkdir(folderName, { recursive: true });
