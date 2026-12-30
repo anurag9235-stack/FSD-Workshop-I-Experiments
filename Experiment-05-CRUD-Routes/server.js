@@ -61,5 +61,6 @@ const server = http.createServer(async (req, res) => {
   }
   return send(res, 404, { message: "Route not found" });
 });
+// Demonstrates CRUD operations for student records using Node.js http module
 
 server.listen(3001, () => console.log("CRUD server running at http://localhost:3001"));
