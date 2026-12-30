@@ -2,6 +2,7 @@ import express from "express";
 import mongoose from "mongoose";
 import dotenv from "dotenv";
 
+// Demonstrates a REST API for student records using Express and MongoDB
 dotenv.config();
 const app = express();
 app.use(express.json());
