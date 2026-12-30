@@ -7,6 +7,7 @@ db.students.insertOne({
   age: 20,
   branch: "ECE"
 });
+// Check the inserted document
 show dbs;
 show collections;
 db.students.find();
