@@ -12,3 +12,4 @@
     "graphql": "^15.10.1"
   }
 }
+// Demonstrates a simple GraphQL API using Express and express-graphql
